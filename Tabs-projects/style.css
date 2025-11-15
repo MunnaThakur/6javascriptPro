@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: whitesmoke;
+    font-family: "Oswald", sans-serif;
+    color: rgb(0, 77, 151,1);
+}
+img{
+    display: block;
+    height: 30rem;
+    object-fit: cover;
+    width: 100%;
+    margin-bottom: 2rem;
+}
+.main-container{
+    width: 90vw;
+    max-width: 1170px;
+    min-width: 340;
+    margin: auto;
+    padding: 5rem 0;
+}
+.tabs{
+    background-color: rgba(178, 214, 65, 1);
+    border-radius: 0.5rem;
+    grid-template-rows: auto 1fr;
+    /* height: 30rem; */
+}
+button{
+    padding: 1rem 0;
+    border: none;
+    font-size: 1rem;
+    background-color: #f98f04;
+    cursor: pointer;
+    letter-spacing: 0.25rem;
+    transition: all 0.3s linear;
+}
+.button-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+button.live{
+    background-color: rgba(178, 214, 65, 1);
+}
+.button:nth-child(1){
+    border-top-left-radius: 0.5rem;
+}
+.button:nth-child(3){
+    border-top-right-radius: 0.5rem;
+}
+.button:hover:not(.live){
+    background-color: #fc1d0e;
+    color: white;
+}
+.tabs-content{
+    padding: 2rem 1.5rem;
+}
+.text{
+    display: none;
+}
+.text.live{
+    display: block;
+}
+.text.live{
+    background-color: rgba(178, 214, 65, 1);
+}
+
+@media (min-width: 992px){
+    .image{
+        margin-bottom: 0;
+    }
+    .main-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 2rem;
+    }
+}

@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Tac+One&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1707343848723-bd87dea7b118?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+}
+h1{
+    font-family: "Tac One", sans-serif;
+    font-size: 4rem;
+    letter-spacing: 2px;
+    color: dodgerblue;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.btn{
+    font-size: 20px;
+    padding: 10px 20px;
+    background-color: aquamarine;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    width: 200px;
+    color: black;
+}
+.btn:hover{
+    filter: brightness(0.8);
+}
+.active.container{
+    filter: blur(5px) brightness(.7);
+}
+
+.popup-container{
+    position: fixed;
+    height: 200px;
+    width: 400px;
+    left: 50%;
+    top: 30%;
+    transform: translate(-50%);
+    background-color: chocolate;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    opacity: 1;
+    transition: all 0.7s;
+}
+
+h4{
+    font-family: sans-serif;
+    font-size: 30px;
+    margin: 10px 0;
+    color: lightblue;
+}
+label{
+    font-family: sans-serif;
+    color: lightblue;
+}
+.popup-btn{
+    background-color: aquamarine;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    border: 2px solid;
+}
+.input{
+    padding: 10px;
+    border: 2px solid;
+    font-size: 20px;
+    margin: 10px 0;
+    text-align: center;
+}
+.input::placeholder{
+    color: lightgray;
+}
+.close-icon{
+    cursor: pointer;
+    color: white;
+    position: absolute;
+    right: 20px;
+}
+.close-icon:hover{
+    color: aquamarine;
+}
+.active.popup-container{
+    visibility: hidden;
+    opacity: 0;
+    top: 10%;
+}
